@@ -1,0 +1,2 @@
+# SCARY JESTER website
+Create a public GitHub repository named scary-jester. Upload index.html and logo.png to the root of main. In Settings > Pages choose Deploy from a branch, main, / (root), Save. Use the URL GitHub displays. Review GitHub Pages terms before publishing; this is a non-transactional informational site, not a token sale. No token or social accounts are deployed. Update verified links and final tokenomics before launch.
